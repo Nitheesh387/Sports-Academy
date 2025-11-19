@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programs | Elite Sports Academy</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">Elite<span>Academy</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="coaches.html">Coaches</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Programs Section -->
+    <section class="section bg-light" id="programs">
+        <div class="container">
+            <header class="section-header" data-animate="fade-up">
+                <h2>Sports Programs</h2>
+                <p>Professional training programs crafted for every age group and skill level.</p>
+            </header>
+            <div class="card-grid">
+                <article class="card" data-animate="zoom-in">
+                    <h3>Football</h3>
+                    <p>Elite tactical and technical coaching with position-specific drills and fitness.</p>
+                </article>
+                <article class="card" data-animate="zoom-in" data-delay="50">
+                    <h3>Cricket</h3>
+                    <p>Batting, bowling, and fielding excellence with match-simulation practice.</p>
+                </article>
+                <article class="card" data-animate="zoom-in" data-delay="100">
+                    <h3>Basketball</h3>
+                    <p>Skill-focused training to enhance shooting, dribbling, and court awareness.</p>
+                </article>
+                <article class="card" data-animate="zoom-in" data-delay="150">
+                    <h3>Swimming</h3>
+                    <p>Stroke correction, stamina building, and competition-focused swim coaching.</p>
+                </article>
+                <article class="card" data-animate="zoom-in" data-delay="200">
+                    <h3>Athletics</h3>
+                    <p>Track & field training with speed, strength, and endurance development.</p>
+                </article>
+                <article class="card" data-animate="zoom-in" data-delay="250">
+                    <h3>Fitness & Conditioning</h3>
+                    <p>Functional workouts designed to build strength, agility, and resilience.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Elite<span>Academy</span></h3>
+                <p>Inspiring the next generation of champions through discipline, passion, and performance.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="coaches.html">Coaches</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="icon icon-fb"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="icon icon-ig"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="icon icon-tw"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Elite Sports Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

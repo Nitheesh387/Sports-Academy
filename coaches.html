@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coaches | Elite Sports Academy</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">Elite<span>Academy</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="coaches.html">Coaches</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Coaches Section -->
+    <section class="section" id="coaches">
+        <div class="container">
+            <header class="section-header" data-animate="fade-up">
+                <h2>Meet Our Coaches</h2>
+                <p>Experienced professionals dedicated to bringing out your best performance.</p>
+            </header>
+            <div class="coach-grid">
+                <article class="coach-card" data-animate="fade-up">
+                    <div class="coach-photo coach-photo-1"></div>
+                    <h3>Alex Morgan</h3>
+                    <p class="role">Head Football Coach</p>
+                    <div class="coach-socials">
+                        <a href="#" aria-label="Alex on Facebook"><i class="icon icon-fb"></i></a>
+                        <a href="#" aria-label="Alex on Instagram"><i class="icon icon-ig"></i></a>
+                        <a href="#" aria-label="Alex on Twitter"><i class="icon icon-tw"></i></a>
+                    </div>
+                </article>
+                <article class="coach-card" data-animate="fade-up" data-delay="100">
+                    <div class="coach-photo coach-photo-2"></div>
+                    <h3>Rahul Sharma</h3>
+                    <p class="role">Cricket Performance Coach</p>
+                    <div class="coach-socials">
+                        <a href="#" aria-label="Rahul on Facebook"><i class="icon icon-fb"></i></a>
+                        <a href="#" aria-label="Rahul on Instagram"><i class="icon icon-ig"></i></a>
+                        <a href="#" aria-label="Rahul on Twitter"><i class="icon icon-tw"></i></a>
+                    </div>
+                </article>
+                <article class="coach-card" data-animate="fade-up" data-delay="200">
+                    <div class="coach-photo coach-photo-3"></div>
+                    <h3>Sophia Lee</h3>
+                    <p class="role">Basketball Skills Coach</p>
+                    <div class="coach-socials">
+                        <a href="#" aria-label="Sophia on Facebook"><i class="icon icon-fb"></i></a>
+                        <a href="#" aria-label="Sophia on Instagram"><i class="icon icon-ig"></i></a>
+                        <a href="#" aria-label="Sophia on Twitter"><i class="icon icon-tw"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Elite<span>Academy</span></h3>
+                <p>Inspiring the next generation of champions through discipline, passion, and performance.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="coaches.html">Coaches</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="icon icon-fb"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="icon icon-ig"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="icon icon-tw"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Elite Sports Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

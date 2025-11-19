@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testimonials | Elite Sports Academy</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">Elite<span>Academy</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="coaches.html">Coaches</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <header class="section-header" data-animate="fade-up">
+                <h2>What Our Athletes Say</h2>
+                <p>Real stories from players who transformed their game with us.</p>
+            </header>
+            <div class="testimonial-slider" id="testimonialSlider" data-animate="fade-up">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <article class="testimonial">
+                        <p>
+                            "Elite Sports Academy completely changed my approach to training. The coaches are
+                            detail-oriented and genuinely care about your growth."
+                        </p>
+                        <h4>Aarav Mehta</h4>
+                        <span>U17 Football Scholar</span>
+                    </article>
+                    <article class="testimonial">
+                        <p>
+                            "The facilities are top-notch and the programs are structured yet flexible. I became
+                            stronger, faster, and more confident on the court."
+                        </p>
+                        <h4>Priya Singh</h4>
+                        <span>Basketball Athlete</span>
+                    </article>
+                    <article class="testimonial">
+                        <p>
+                            "From technique correction to mental conditioning, the academy covers everything I
+                            needed to perform at my best in competitions."
+                        </p>
+                        <h4>Adam Johnson</h4>
+                        <span>State-Level Swimmer</span>
+                    </article>
+                </div>
+                <div class="testimonial-dots" id="testimonialDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Elite<span>Academy</span></h3>
+                <p>Inspiring the next generation of champions through discipline, passion, and performance.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="coaches.html">Coaches</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="icon icon-fb"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="icon icon-ig"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="icon icon-tw"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Elite Sports Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
